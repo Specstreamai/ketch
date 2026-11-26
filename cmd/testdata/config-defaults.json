@@ -51,7 +51,8 @@
     "serpbase",
     "degoog",
     "serply",
-    "youcom"
+    "youcom",
+    "specstream"
   ],
   "available_code_backends": [
     "grepapp",
@@ -68,5 +69,7 @@
   "parallel_api_keys_count": 0,
   "degoog_url": "",
   "serply_api_key_set": false,
-  "serply_api_keys_count": 0
+  "serply_api_keys_count": 0,
+  "specstream_api_key_set": false,
+  "specstream_api_keys_count": 0
 }

@@ -76,6 +76,7 @@ var providers = []Provider{
 	degoogProvider(),
 	serplyProvider(),
 	youcomProvider(),
+	specstreamProvider(),
 }
 
 // Providers returns the descriptors in their stable presentation order.

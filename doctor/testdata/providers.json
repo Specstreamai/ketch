@@ -84,6 +84,13 @@
     "latency_ms": 0
   },
   {
+    "surface": "search",
+    "backend": "specstream",
+    "status": "no_key",
+    "detail": "API key not set (create one at https://specstream.ai/workspace then: ketch config set specstream_api_key \u003ckey\u003e)",
+    "latency_ms": 0
+  },
+  {
     "surface": "code",
     "backend": "grepapp",
     "status": "ok",
